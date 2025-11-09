@@ -1,0 +1,143 @@
+<!-- FILE: modules/overview.html -->
+<div class="module-header">
+    <h2>Dashboard Overview</h2>
+    <div>
+        <button class="btn btn-outline" onclick="refreshDashboard()">
+            <span>🔄</span> Refresh
+        </button>
+    </div>
+</div>
+
+<div class="stats-grid">
+    <div class="stat-card">
+        <h4>Total Employees</h4>
+        <div class="number" id="totalEmployees">0</div>
+        <p class="subtitle">Active in organization</p>
+    </div>
+    
+    <div class="stat-card">
+        <h4>Total Skills</h4>
+        <div class="number" id="totalSkills">0</div>
+        <p class="subtitle">Tracked competencies</p>
+    </div>
+    
+    <div class="stat-card">
+        <h4>Active Projects</h4>
+        <div class="number" id="totalProjects">0</div>
+        <p class="subtitle">Currently running</p>
+    </div>
+    
+    <div class="stat-card">
+        <h4>Departments</h4>
+        <div class="number" id="totalDepartments">0</div>
+        <p class="subtitle">Across organization</p>
+    </div>
+</div>
+
+<div class="card">
+    <h3>📊 Skills Distribution</h3>
+    <p>Number of employees proficient in each skill</p>
+    <div class="chart-container">
+        <canvas id="overviewChart"></canvas>
+    </div>
+</div>
+
+<div class="card">
+    <h3>📈 Recent Activity</h3>
+    <div class="activity-list">
+        <div class="activity-item">
+            <div class="activity-icon">👤</div>
+            <div class="activity-content">
+                <strong>New Employee Added</strong>
+                <p>John Doe joined Engineering department</p>
+                <span class="activity-time">2 hours ago</span>
+            </div>
+        </div>
+        
+        <div class="activity-item">
+            <div class="activity-icon">⭐</div>
+            <div class="activity-content">
+                <strong>Skill Assigned</strong>
+                <p>React.js assigned to Jane Smith at Advanced level</p>
+                <span class="activity-time">5 hours ago</span>
+            </div>
+        </div>
+        
+        <div class="activity-item">
+            <div class="activity-icon">📁</div>
+            <div class="activity-content">
+                <strong>Project Created</strong>
+                <p>E-commerce Platform project started</p>
+                <span class="activity-time">1 day ago</span>
+            </div>
+        </div>
+    </div>
+</div>
+
+<style>
+.activity-list {
+    margin-top: 20px;
+}
+
+.activity-item {
+    display: flex;
+    gap: 15px;
+    padding: 15px;
+    border-bottom: 1px solid var(--light-gray);
+    transition: background 0.3s;
+}
+
+.activity-item:last-child {
+    border-bottom: none;
+}
+
+.activity-item:hover {
+    background: var(--light-gray);
+}
+
+.activity-icon {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+}
+
+.activity-content {
+    flex: 1;
+}
+
+.activity-content strong {
+    display: block;
+    color: var(--text-dark);
+    margin-bottom: 5px;
+}
+
+.activity-content p {
+    margin: 0 0 5px 0;
+    color: var(--text-light);
+    font-size: 0.9rem;
+}
+
+.activity-time {
+    font-size: 0.8rem;
+    color: var(--text-light);
+}
+
+.subtitle {
+    font-size: 0.85rem;
+    color: var(--text-light);
+    margin-top: 5px;
+}
+</style>
+
+<script>
+function refreshDashboard() {
+    location.reload();
+}
+</script>

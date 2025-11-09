@@ -1,0 +1,44 @@
+<!-- FILE: modules/visualization.html -->
+<div class="module-header">
+    <h2>Skills Visualization</h2>
+</div>
+
+<div class="viz-grid">
+    <!-- Employee Skill Profile -->
+    <div class="card">
+        <h3>Employee Skill Profile</h3>
+        <div class="form-group">
+            <label for="vizEmployeeSelect">Select Employee</label>
+            <select id="vizEmployeeSelect">
+                <option value="">Choose an employee</option>
+            </select>
+        </div>
+        <div class="chart-container">
+            <canvas id="radarChart"></canvas>
+        </div>
+    </div>
+    
+    <!-- Skills Distribution -->
+    <div class="card">
+        <h3>Skills Distribution</h3>
+        <div class="chart-container">
+            <canvas id="skillsBarChart"></canvas>
+        </div>
+    </div>
+    
+    <!-- Department Distribution -->
+    <div class="card">
+        <h3>Department Skill Distribution</h3>
+        <div class="chart-container">
+            <canvas id="deptPieChart"></canvas>
+        </div>
+    </div>
+    
+    <!-- Skill Level Heatmap -->
+    <div class="card full-width">
+        <h3>Team Skill Matrix</h3>
+        <div id="heatmapContainer" class="heatmap-container">
+            <!-- Heatmap will be generated here -->
+        </div>
+    </div>
+</div>

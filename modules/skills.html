@@ -1,0 +1,62 @@
+<!-- FILE: modules/skills.html -->
+<div class="module-header">
+    <h2>Skills Management</h2>
+    <button class="btn btn-primary" id="addSkillBtn">
+        <span>➕</span> Add Skill
+    </button>
+</div>
+
+<div class="card">
+    <div class="search-section">
+        <input type="text" id="skillSearch" class="search-input" placeholder="Search skills...">
+        <button class="btn btn-secondary" id="searchSkillBtn">Search</button>
+    </div>
+    
+    <div class="table-container">
+        <table class="data-table" id="skillTable">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Skill Name</th>
+                    <th>Description</th>
+                    <th>Employees with Skill</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="skillTableBody">
+                <tr>
+                    <td colspan="5" class="text-center">Loading...</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+
+<!-- Add/Edit Skill Modal -->
+<div class="modal" id="skillModal">
+    <div class="modal-overlay" id="skillModalOverlay"></div>
+    <div class="modal-content">
+        <div class="modal-header">
+            <h3 id="skillModalTitle">Add Skill</h3>
+            <button class="modal-close" id="closeSkillModal">&times;</button>
+        </div>
+        <form id="skillForm" class="modal-body">
+            <input type="hidden" id="skillId">
+            
+            <div class="form-group">
+                <label for="skillName">Skill Name *</label>
+                <input type="text" id="skillName" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="skillDescription">Description</label>
+                <textarea id="skillDescription" rows="4"></textarea>
+            </div>
+            
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" id="cancelSkillBtn">Cancel</button>
+                <button type="submit" class="btn btn-primary">Save Skill</button>
+            </div>
+        </form>
+    </div>
+</div>
